@@ -23,7 +23,7 @@ window.__ROST = {
  "Rundan är klar!": "d195cca401",
  "stjärnor totalt.": "75523124e4",
  "Nu blir det svårare!": "b2aab7948d",
- "Nu finns det både röda och blå nötter i påsen.": "3372165072",
+ "Nu kan det finnas både röda och blå nötter i påsen.": "3372165072",
  "Två påsar. Tryck på den påse där chansen är störst.": "3b14715960",
  "noll": "68500586eb",
  "0": "68500586eb",

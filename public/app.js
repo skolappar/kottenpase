@@ -313,7 +313,7 @@
         h.push(pase(bx + bw * 0.06, by + bh * 0.02, bw * 0.88, bh * 0.78, p.pasar[i]));
         if (S.klar || S.visaRatt) {
           var n = rakna(p.pasar[i], p.farg);
-          h.push('<text x="' + (bx + bw / 2) + '" y="' + (by + bh * 0.96) + '" text-anchor="middle" font-size="' + (L.liggande ? 28 : 30) + '" font-weight="800" fill="' + FARG[p.farg].farg + '">' + n + ' ' + FARG[p.farg].namn + (n === 1 ? '' : 'a') + ' av ' + p.pasar[i].length + '</text>');
+          h.push('<text x="' + (bx + bw / 2) + '" y="' + (by + bh * 0.96) + '" text-anchor="middle" font-size="' + (L.liggande ? 28 : 30) + '" font-weight="800" fill="' + FARG[p.farg].farg + '">' + n + ' ' + (n === 1 ? FARG[p.farg].namn : FARG[p.farg].flera) + ' av ' + p.pasar[i].length + '</text>');
         }
         h.push('</g>');
       }
@@ -465,7 +465,7 @@
     document.getElementById("overlay").hidden = true;
     ritaStjarnor(); kottenByt("glad");
     spar("round_start"); spar("level", niva);
-    if (niva === 2) setTimeout(function () { sag("Nu finns det både röda och blå nötter i påsen."); }, 900);
+    if (niva === 2) setTimeout(function () { sag("Nu kan det finnas både röda och blå nötter i påsen."); }, 900);
     if (niva === 3) setTimeout(function () { sag("Två påsar. Tryck på den påse där chansen är störst."); }, 900);
     nyUppgift();
   }
